@@ -36,7 +36,37 @@ model_ts*.txt
 .vscode
 _darcs
 
-# demo 
+# demo
 **/node_modules
 yarn.lock
 package-lock.json
+
+# ===== sam_road research additions below =====
+
+# Checkpoints
+*.ckpt
+sam_ckpts/
+
+# Output directories
+output_haikou/
+output_haikou_v2/
+output_haikou_v3/
+output/
+
+# Test data
+test_haikou/
+test_haikou_v2/
+
+# Images
+*.png
+
+# Profiling
+*.lprof
+
+# HuggingFace cache
+.cache/
+
+# Data files
+**/data_split.json
+spacenet_metrics/gt.json
+spacenet_metrics/prop.json
